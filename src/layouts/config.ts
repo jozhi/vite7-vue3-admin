@@ -35,20 +35,21 @@ export interface LayoutsConfig {
 
 /** 默认配置 */
 const DEFAULT_CONFIG: LayoutsConfig = {
-  layoutMode: LayoutModeEnum.Left,
-  showSettings: true,
-  showTagsView: true,
-  fixedHeader: true,
-  showFooter: true,
-  showLogo: true,
-  showNotify: true,
-  showThemeSwitch: true,
-  showScreenfull: true,
-  showSearchMenu: true,
-  cacheTagsView: false,
-  showWatermark: true,
-  showGreyMode: false,
-  showColorWeakness: false
+  layoutMode: LayoutModeEnum.LeftTop,  // 布局模式
+  showSettings: false, // 显示设置按钮和面板
+
+  showTagsView: false, // 显示标签栏
+  fixedHeader: true,  // 显示 Logo
+  showFooter: true, // 固定 Header
+  showLogo: false, // 显示页脚
+  showNotify: false, // 显示消息通知
+  showThemeSwitch: false,  // 显示切换主题按钮
+  showScreenfull: false, // 显示全屏按钮
+  showSearchMenu: false, // 显示搜索按钮
+  cacheTagsView: false, // 是否缓存标签栏
+  showWatermark: false,  // 开启系统水印
+  showGreyMode: false,  // 显示灰色模式
+  showColorWeakness: false  // 显示色弱模式
 }
 
 /** 项目配置 */
